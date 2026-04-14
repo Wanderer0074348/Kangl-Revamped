@@ -1,0 +1,11 @@
+[project]
+name = "kangl"
+version = "0.1.0"
+description = "AI-powered DevOps helper"
+requires-python = ">=3.13"
+dependencies = [
+    "anthropic>=0.40.0",
+    "typer>=0.13.0",
+    "rich>=13.0.0",
+    "python-dotenv>=1.2.2",
+]

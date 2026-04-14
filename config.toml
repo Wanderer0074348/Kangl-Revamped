@@ -1,0 +1,28 @@
+[scanner]
+max_file_read_bytes = 65536
+max_scan_depth = 5
+
+[detector]
+high_confidence_score_threshold = 30
+
+[ai]
+model = "claude-haiku-4-5-20251001"
+chat_model = "claude-haiku-4-5-20251001"
+max_tokens = 512
+max_config_file_bytes = 4096
+key_config_files = [
+    "package.json",
+    "pyproject.toml",
+    "go.mod",
+    "Cargo.toml",
+    "pom.xml",
+    "build.gradle",
+    "build.gradle.kts",
+    "Gemfile",
+    "pubspec.yaml",
+    "composer.json",
+    "mix.exs",
+    "stack.yaml",
+    "Package.swift",
+    "requirements.txt",
+]
